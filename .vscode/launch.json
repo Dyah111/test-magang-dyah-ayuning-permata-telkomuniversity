@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-Bootcamp2019Application<quis-bootcamp-2019-telkom-mlpt>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.tabeldata.bootcamp.Bootcamp2019Application",
+            "projectName": "quis-bootcamp-2019-telkom-mlpt",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
